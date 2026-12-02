@@ -26,3 +26,7 @@ Abre un chat de Codex en tu proyecto y escribe algo como esto.
 > Usa `$panel-de-expertos` para investigar si la intervención A mejora el rendimiento con los datos de este proyecto. Contrasta explicaciones rivales y guarda el expediente.
 
 El modo automático ejecuta hasta tres rondas por defecto. Pide **modo dirigido** para completar una sola ronda y decidir tú si se abre otra.
+
+## Licencia
+
+Disponible bajo la [licencia MIT](LICENSE).
