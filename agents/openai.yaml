@@ -1,0 +1,4 @@
+interface:
+  display_name: "Panel de expertos"
+  short_description: "Investiga hipótesis con debate y verificación"
+  default_prompt: "Usa $panel-de-expertos para investigar esta pregunta, contrastar hipótesis y verificar los hallazgos."
